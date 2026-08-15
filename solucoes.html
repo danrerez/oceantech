@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>oceantech — Soluções</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Zalando+Sans+Expanded:wght@700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER / HERO -->
+  <header class="header wrap">
+    <img class="bg" src="assets/bg.png" alt="" />
+
+    <nav class="nav-menu">
+      <p class="logo heading">oceantech</p>
+      <div class="nav-links">
+        <a href="index.html#sobre-nos" class="nav-link heading">Sobre Nós</a>
+        <a href="#" class="nav-pill heading">Soluções</a>
+      </div>
+      <a href="#contato" class="btn-white">
+        Quero contratar
+        <span class="btn-icon"><img src="assets/arrow-icon.svg" alt="" /></span>
+      </a>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title heading">Soluções que conectam tecnologia e resultados</h1>
+        <p class="hero-subtitle">Da automação à inteligência artificial, criamos soluções digitais para transformar a forma como sua empresa trabalha, cresce e se conecta com seus clientes.</p>
+      </div>
+      <div class="hero-buttons">
+        <a href="#contato" class="btn-white">
+          Contratar agora
+          <span class="btn-icon"><img src="assets/arrow-icon.svg" alt="" /></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="header-spacer"></div>
+  </header>
+
+  <!-- DESENVOLVIMENTO WEB (imagem à direita) -->
+  <section class="feature-section wrap">
+    <div class="feature-inner">
+      <div class="feature-content">
+        <div class="feature-title-container">
+          <span class="pill heading">Desenvolvimento Web</span>
+          <p class="feature-title-small heading">Experiências digitais que representam sua empresa.</p>
+        </div>
+        <div class="feature-text">
+          <p>Criamos sites, sistemas e plataformas web modernas, responsivas e pensadas para oferecer uma experiência intuitiva aos usuários.</p>
+          <p>Do primeiro acesso à conversão, cada detalhe é desenvolvido para unir design, desempenho e funcionalidade.</p>
+        </div>
+      </div>
+      <div class="feature-image-wrap">
+        <img src="assets/desenvolvimento web.jpg" alt="Desenvolvimento web" />
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTOMAÇÃO DE PROCESSOS (imagem à esquerda) -->
+  <section class="feature-section wrap">
+    <div class="feature-inner reverse">
+      <div class="feature-content">
+        <div class="feature-title-container">
+          <span class="pill heading">Automação de Processos</span>
+          <p class="feature-title-small heading">Menos trabalho manual. Mais eficiência.</p>
+        </div>
+        <div class="feature-text">
+          <p>Identificamos tarefas repetitivas e transformamos processos manuais em fluxos automatizados.</p>
+          <p>Com a tecnologia trabalhando a favor da sua equipe, sua empresa reduz erros, economiza tempo e aumenta a produtividade sem precisar aumentar a complexidade da operação.</p>
+        </div>
+      </div>
+      <div class="feature-image-wrap">
+        <img src="assets/automação.webp" alt="Automação de processos" />
+      </div>
+    </div>
+  </section>
+
+  <!-- INTELIGÊNCIA ARTIFICIAL (imagem à direita) -->
+  <section class="feature-section wrap">
+    <div class="feature-inner">
+      <div class="feature-content">
+        <div class="feature-title-container">
+          <span class="pill heading">Inteligência Artificial</span>
+          <p class="feature-title-small heading">Transforme dados em decisões mais inteligentes.</p>
+        </div>
+        <div class="feature-text">
+          <p>Aplicamos inteligência artificial de forma prática para resolver problemas reais do dia a dia das empresas.</p>
+          <p>Criamos soluções capazes de automatizar atendimentos, analisar informações, gerar insights e apoiar equipes em tarefas que exigem velocidade e inteligência.</p>
+        </div>
+      </div>
+      <div class="feature-image-wrap">
+        <img src="assets/IA.jpg" alt="Inteligência artificial" />
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section wrap" id="contato">
+    <div class="contact-inner">
+      <div class="contact-content">
+        <span class="pill heading">Contato</span>
+        <h2 class="contact-title heading">Pronto para <span class="accent">transformar</span> seu negócio?</h2>
+        <p class="contact-desc">Conte para a OceanTech qual é o seu desafio. Nossa equipe encontra a tecnologia certa para transformar sua ideia em resultado.</p>
+      </div>
+
+      <form class="contact-form" onsubmit="return false;">
+        <div class="contact-form-fields">
+          <div class="form-item">
+            <label for="nome">Nome</label>
+            <input id="nome" type="text" placeholder="Seu nome completo" />
+          </div>
+          <div class="form-item">
+            <label for="email">E-mail</label>
+            <input id="email" type="email" placeholder="Seu melhor e-mail" />
+          </div>
+          <div class="form-item">
+            <label for="telefone">Telefone (com DDD)</label>
+            <input id="telefone" type="tel" placeholder="Seu telefone para contato" />
+          </div>
+        </div>
+        <button type="submit" class="form-submit">Solicitar orçamento</button>
+      </form>
+    </div>
+
+    <img class="divider-img" src="assets/divider.svg" alt="" />
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer wrap">
+    <div class="footer-inner">
+      <p class="footer-logo heading">oceantech</p>
+      <div class="footer-links">
+        <a href="#">Políticas de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

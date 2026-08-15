@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>oceantech</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Zalando+Sans+Expanded:wght@700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .about-title-big { font-size: 64px; line-height: 1; }
+  .about-title-small { font-size: 40px; line-height: 1; margin-bottom: 0; }
+</style>
+</head>
+<body>
+
+  <!-- HEADER / HERO -->
+  <header class="header wrap">
+    <img class="bg" src="assets/bg.png" alt="" />
+
+    <nav class="nav-menu">
+      <p class="logo heading">oceantech</p>
+      <div class="nav-links">
+        <a href="#sobre-nos" class="nav-pill heading">Sobre nós</a>
+        <a href="solucoes.html" class="nav-link heading">Soluções</a>
+      </div>
+      <a href="#contato" class="btn-white">
+        Quero contratar
+        <span class="btn-icon"><img src="assets/arrow-icon.svg" alt="" /></span>
+      </a>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title heading">Um oceano de soluções de tecnologia para sua empresa</h1>
+        <p class="hero-subtitle">Tecnologia inteligente para simplificar processos, impulsionar resultados e preparar sua empresa para o futuro.</p>
+      </div>
+      <div class="hero-buttons">
+        <a href="#contato" class="btn-white">
+          Contratar agora
+          <span class="btn-icon"><img src="assets/arrow-icon.svg" alt="" /></span>
+        </a>
+        <a href="solucoes.html" class="btn-outline">Ver soluções</a>
+      </div>
+    </div>
+
+    <div class="header-spacer"></div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="feature-section wrap" id="sobre-nos">
+    <div class="feature-inner">
+      <div class="feature-content">
+        <div class="feature-title-container">
+          <span class="pill heading">Sobre nós</span>
+          <div class="heading">
+            <p class="about-title-small">Conheça a</p>
+            <p class="about-title-big">oceantech</p>
+          </div>
+        </div>
+        <div class="feature-text">
+          <p>A OceanTech nasceu para transformar desafios empresariais em soluções digitais simples, eficientes e inteligentes.</p>
+          <p>Unimos tecnologia, inovação e estratégia para ajudar empresas a otimizar seus processos, melhorar sua operação e encontrar novas oportunidades de crescimento.</p>
+        </div>
+      </div>
+      <div class="feature-image-wrap" style="height:480px;">
+        <img src="assets/sobre nós.jpg" alt="Equipe OceanTech trabalhando" />
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTIONS -->
+  <section class="solutions-section wrap" id="solucoes">
+    <div class="solutions-inner">
+      <div class="solutions-title-container">
+        <span class="pill heading">Soluções</span>
+        <h2 class="solutions-title heading">Tudo o que oferecemos<br />para sua empresa</h2>
+      </div>
+
+      <div class="solutions-cards">
+        <div class="solution-card">
+          <div class="solution-icon"><img src="assets/pc-icon.svg" alt="" /></div>
+          <h3>Desenvolvimento Web</h3>
+          <p>Criamos experiências digitais rápidas, modernas e alinhadas aos objetivos do seu negócio.</p>
+        </div>
+        <div class="solution-card">
+          <div class="solution-icon"><img src="assets/automation-icon.svg" alt="" /></div>
+          <h3>Automação de Processos</h3>
+          <p>Automatizamos processos para reduzir erros, economizar tempo e permitir que sua equipe foque no que realmente importa.</p>
+        </div>
+        <div class="solution-card">
+          <div class="solution-icon"><img src="assets/ai-icon.svg" alt="" /></div>
+          <h3>Soluções em IA</h3>
+          <p>Utilizamos IA para otimizar operações, analisar informações e criar novas possibilidades para sua empresa</p>
+        </div>
+      </div>
+
+      <div class="action-buttons">
+        <a href="#contato" class="btn-white">
+          Contratar agora
+          <span class="btn-icon"><img src="assets/arrow-icon.svg" alt="" /></span>
+        </a>
+        <a href="solucoes.html" class="btn-outline">Ver soluções</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section wrap" id="contato">
+    <div class="contact-inner">
+      <div class="contact-content">
+        <span class="pill heading">Contato</span>
+        <h2 class="contact-title heading">Pronto para <span class="accent">transformar</span> seu negócio?</h2>
+        <p class="contact-desc">Conte para a OceanTech qual é o seu desafio. Nossa equipe encontra a tecnologia certa para transformar sua ideia em resultado.</p>
+      </div>
+
+      <form class="contact-form" onsubmit="return false;">
+        <div class="contact-form-fields">
+          <div class="form-item">
+            <label for="nome">Nome</label>
+            <input id="nome" type="text" placeholder="Seu nome completo" />
+          </div>
+          <div class="form-item">
+            <label for="email">E-mail</label>
+            <input id="email" type="email" placeholder="Seu melhor e-mail" />
+          </div>
+          <div class="form-item">
+            <label for="telefone">Telefone (com DDD)</label>
+            <input id="telefone" type="tel" placeholder="Seu telefone para contato" />
+          </div>
+        </div>
+        <button type="submit" class="form-submit">Solicitar orçamento</button>
+      </form>
+    </div>
+
+    <img class="divider-img" src="assets/divider.svg" alt="" />
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer wrap">
+    <div class="footer-inner">
+      <p class="footer-logo heading">oceantech</p>
+      <div class="footer-links">
+        <a href="#">Políticas de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
